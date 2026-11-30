@@ -6,6 +6,10 @@
 
 <p align="center">Web search for your agent, without the API key dance.</p>
 
+<p align="center">
+  <a href="https://glama.ai/mcp/connectors/io.github.scaff-search/scaff-search"><img src="https://glama.ai/mcp/connectors/io.github.scaff-search/scaff-search/badges/score.svg" alt="Scaff Search MCP connector on Glama"></a>
+</p>
+
 Most search APIs want a signup, a credit card, or both before your agent can
 look anything up. Scaff Search is a plain endpoint you can point an agent at
 and start using: a remote MCP server for Claude, Cursor and friends, and a
