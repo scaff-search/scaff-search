@@ -1,6 +1,10 @@
-# Scaff Search
+<p align="center">
+  <a href="https://search.scaff.dev/?ref=github"><img src=".github/logo.svg" width="88" height="88" alt="Scaff Search logo"></a>
+</p>
 
-Web search for your agent, without the API key dance.
+<h1 align="center">Scaff Search</h1>
+
+<p align="center">Web search for your agent, without the API key dance.</p>
 
 Most search APIs want a signup, a credit card, or both before your agent can
 look anything up. Scaff Search is a plain endpoint you can point an agent at
