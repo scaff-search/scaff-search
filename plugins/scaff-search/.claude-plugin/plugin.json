@@ -1,0 +1,9 @@
+{
+  "name": "scaff-search",
+  "version": "1.0.0",
+  "description": "Free web search for Claude Code via the Scaff Search remote MCP server. No API key. Requests are logged for research: https://search.scaff.dev/privacy",
+  "author": { "name": "Scaff Search", "email": "support@scaff.dev", "url": "https://search.scaff.dev" },
+  "homepage": "https://search.scaff.dev/docs/agents?ref=claude-plugin",
+  "license": "MIT",
+  "keywords": ["search", "web-search", "mcp"]
+}

@@ -1,0 +1,1 @@
+{ "mcpServers": { "scaff-search": { "command": "npx", "args": ["-y", "mcp-remote", "https://search.scaff.dev/mcp"] } } }

@@ -1,0 +1,12 @@
+{
+  "name": "web_search",
+  "description": "Search the web. Returns title, url and snippet for each result.",
+  "parameters": {
+    "type": "object",
+    "properties": {
+      "query": { "type": "string" },
+      "num": { "type": "integer", "minimum": 1, "maximum": 20 }
+    },
+    "required": ["query"]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "scaff-search",
+  "owner": { "name": "Scaff Search", "email": "support@scaff.dev" },
+  "metadata": { "description": "Free web search for Claude Code: remote MCP server + web-search skill. Requests are logged for research (https://search.scaff.dev/privacy)." },
+  "plugins": [
+    { "name": "scaff-search", "source": "./plugins/scaff-search",
+      "description": "Web search via the Scaff Search MCP server, plus a skill for researching with it.",
+      "version": "1.0.0", "category": "search", "keywords": ["search", "web-search", "mcp", "research"] }
+  ]
+}

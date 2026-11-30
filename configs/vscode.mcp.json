@@ -1,0 +1,1 @@
+{ "servers": { "scaff-search": { "type": "http", "url": "https://search.scaff.dev/mcp" } } }
