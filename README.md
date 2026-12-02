@@ -77,6 +77,14 @@ the browser too.
 There's no hard rate limit. Please keep it to around one request a second
 sustained. Identical queries are cached for 15 minutes.
 
+## How Scaff Search Compares to Other AI Search Engines
+
+See the [full comparison](COMPARISON.md) of Scaff Search with Perplexity, Google AI, ChatGPT Search, Brave Search, Tavily, and Exa — including a feature matrix and guidance on when to use each one.
+
+For a deeper look:
+- [AI Search Engines Compared: 2026 Guide](docs/ai-search-engines-comparison.md) — detailed reviews of each engine
+- [Scaff Search Alternatives](docs/alternatives.md) — when to choose a different tool
+
 ## More
 
 [Docs](https://search.scaff.dev/docs?ref=github) · [Agents & MCP](https://search.scaff.dev/docs/agents?ref=github) ·
