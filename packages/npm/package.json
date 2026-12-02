@@ -1,0 +1,26 @@
+{
+  "name": "scaff-search",
+  "version": "1.0.0",
+  "description": "Free web search API for AI agents. No API key required. Alternative to Tavily, Brave Search, Perplexity, Exa.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "search", "web-search", "ai-search", "search-api", "mcp", "mcp-server",
+    "tavily-alternative", "perplexity-alternative", "brave-search",
+    "langchain", "llamaindex", "ai-agent", "llm", "free-api",
+    "searxng", "meta-search", "openai", "anthropic", "claude"
+  ],
+  "author": "Scaff Search <support@scaff.dev>",
+  "license": "MIT",
+  "homepage": "https://search.scaff.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/scaff-search/scaff-search"
+  },
+  "bugs": {
+    "url": "https://github.com/scaff-search/scaff-search/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

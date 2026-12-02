@@ -3,7 +3,7 @@
   "name": "io.github.scaff-search/scaff-search",
   "title": "Scaff Search",
   "description": "Free web search for AI agents. No API key. Requests are logged for research.",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "websiteUrl": "https://search.scaff.dev/docs/agents",
   "remotes": [
     {
