@@ -1,0 +1,52 @@
+site_name: Scaff Search
+site_url: https://scaff-search.github.io/scaff-search/
+site_description: Free web search API and MCP server for AI agents. No API key required.
+site_author: Scaff Search Team
+repo_url: https://github.com/scaff-search/scaff-search
+repo_name: scaff-search/scaff-search
+edit_uri: edit/main/mkdocs/docs/
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Quickstart: quickstart.md
+  - API Reference: api-reference.md
+  - MCP Setup: mcp-setup.md
+  - Comparisons:
+    - vs Tavily: vs-tavily.md
+    - vs Perplexity: vs-perplexity.md
+    - vs Brave Search: vs-brave.md
+    - All Alternatives: alternatives.md
+  - FAQ: faq.md
+
+plugins:
+  - search
+
+markdown_extensions:
+  - tables
+  - admonition
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
