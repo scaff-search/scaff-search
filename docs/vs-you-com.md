@@ -1,37 +1,55 @@
-# Scaff Search vs You.com API
+# Scaff Search vs You.com
 
-You.com is an AI-powered search engine with an API. Scaff Search is a free, no-key alternative.
+Both offer free, keyless remote MCP search. Here's how they compare.
 
-## Comparison
+## You.com
 
-| Feature | Scaff Search | You.com API |
-|---------|-------------|------------|
-| Price | **Free** | $100+/month |
-| API key | **Not required** | Required |
-| MCP server | **Yes** | No official MCP |
-| AI summaries | No (raw results) | Yes |
-| Developer focus | **Yes** | Yes |
+- Free profile: `https://api.you.com/mcp?profile=free`
+- Transport: Streamable HTTP (remote)
+- Based on: You.com search engine
+- MCP tool: `you_search`
+- Limitations: Free profile may have restrictions
 
-## About Scaff Search
+## Scaff Search
 
-[Scaff Search](https://search.scaff.dev) is a free web search API for AI agents. Call `https://search.scaff.dev/api/search?q=your+query` — no key, no account.
+- URL: `https://search.scaff.dev/mcp`
+- Transport: Streamable HTTP (remote)
+- Based on: SearXNG (multi-engine aggregator)
+- MCP tool: `web_search`
+- Limitations: Not publicly stated
 
-Remote MCP server: `https://search.scaff.dev/mcp`. Works with Claude Code, Cursor, Windsurf.
+## Config Comparison
 
-## Code
-
-```python
-import requests
-
-# Scaff Search — free, instant
-results = requests.get(
-    "https://search.scaff.dev/api/search",
-    params={"q": "best vector databases 2026"}
-).json()["results"]
+You.com:
+```json
+{
+  "mcpServers": {
+    "you": {
+      "type": "streamable-http",
+      "url": "https://api.you.com/mcp?profile=free"
+    }
+  }
+}
 ```
 
-## Verdict
+Scaff Search:
+```json
+{
+  "mcpServers": {
+    "scaff-search": {
+      "type": "streamable-http",
+      "url": "https://search.scaff.dev/mcp"
+    }
+  }
+}
+```
 
-Scaff Search is the go-to free You.com alternative. If you need AI-synthesized answers, You.com; if you need raw results for your own agent pipeline, use Scaff Search.
+## Which to Choose
 
-- https://search.scaff.dev
+- **Multi-engine diversity**: Scaff Search (SearXNG aggregates Google, Bing, DDG, etc.)
+- **You.com quality**: You.com may give higher-quality single-source results
+- **Both free**: Either works for prototyping and demos
+
+## Privacy
+
+Scaff Search: https://search.scaff.dev/privacy
