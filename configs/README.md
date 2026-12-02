@@ -41,3 +41,10 @@ For `mcp-remote` compatible clients (older Claude Desktop, etc.):
   }
 }
 ```
+
+## Additional Configs
+
+- `jetbrains.json` — JetBrains AI Assistant (IntelliJ, PyCharm, etc.)
+- `cody.json` — Sourcegraph Cody
+- `amp.json` — Amp (by Sourcegraph)
+- `tabby.json` — Tabby
