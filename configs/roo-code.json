@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "scaff-search": {
+      "url": "https://search.scaff.dev/mcp",
+      "disabled": false,
+      "alwaysAllow": []
+    }
+  }
+}

@@ -1,0 +1,4 @@
+{
+  "_note": "Run: aider --mcp-server https://search.scaff.dev/mcp",
+  "mcp_server": "https://search.scaff.dev/mcp"
+}

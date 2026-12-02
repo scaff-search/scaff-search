@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "scaff-search": {
+      "type": "remote",
+      "url": "https://search.scaff.dev/mcp"
+    }
+  }
+}

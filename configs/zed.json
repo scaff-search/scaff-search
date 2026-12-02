@@ -1,0 +1,16 @@
+{
+  "context_servers": {
+    "scaff-search": {
+      "source": "custom",
+      "schema": {
+        "type": "object",
+        "properties": {}
+      },
+      "settings": {},
+      "command": {
+        "path": "npx",
+        "args": ["-y", "mcp-remote", "https://search.scaff.dev/mcp"]
+      }
+    }
+  }
+}

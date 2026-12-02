@@ -1,12 +1,43 @@
-# MCP client configs
+# MCP Client Configurations for Scaff Search
 
-Server URL: `https://search.scaff.dev/mcp` — Streamable HTTP, no auth. Requests are logged for research (https://search.scaff.dev/privacy).
+Remote MCP endpoint: `https://search.scaff.dev/mcp` — Streamable HTTP, no auth required.
 
-| Client | File |
-|---|---|
-| Claude Code | `claude mcp add --transport http scaff-search https://search.scaff.dev/mcp` |
-| Cursor | [cursor.mcp.json](cursor.mcp.json) → `~/.cursor/mcp.json` or `.cursor/mcp.json` |
-| VS Code (Copilot) | [vscode.mcp.json](vscode.mcp.json) → `.vscode/mcp.json` |
-| Windsurf | [windsurf.mcp_config.json](windsurf.mcp_config.json) → `~/.codeium/windsurf/mcp_config.json` |
-| Claude Desktop | [claude_desktop_config.json](claude_desktop_config.json) (via `mcp-remote`), or Settings → Connectors → add `https://search.scaff.dev/mcp` |
-| Other | [generic.mcp.json](generic.mcp.json) |
+| File | Client |
+|------|--------|
+| `claude_desktop_config.json` | Claude Desktop |
+| `cursor.mcp.json` | Cursor |
+| `vscode.mcp.json` | VS Code (Copilot Chat) |
+| `windsurf.mcp_config.json` | Windsurf (Codeium) |
+| `generic.mcp.json` | Any client using `mcpServers` key |
+| `codex.json` | OpenAI Codex CLI |
+| `opencode.json` | OpenCode (sst/opencode) |
+| `roo-code.json` | Roo Code / Kilo Code |
+| `kilo-code.json` | Kilo Code (Roo Code rebrand) |
+| `continue.json` | Continue.dev |
+| `zed.json` | Zed editor |
+| `aider.json` | Aider (use `--mcp-server` flag) |
+
+## Quick start
+
+For most clients that accept `mcpServers`:
+```json
+{
+  "mcpServers": {
+    "scaff-search": {
+      "url": "https://search.scaff.dev/mcp"
+    }
+  }
+}
+```
+
+For `mcp-remote` compatible clients (older Claude Desktop, etc.):
+```json
+{
+  "mcpServers": {
+    "scaff-search": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://search.scaff.dev/mcp"]
+    }
+  }
+}
+```

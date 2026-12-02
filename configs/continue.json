@@ -1,0 +1,11 @@
+{
+  "mcpServers": [
+    {
+      "name": "scaff-search",
+      "transport": {
+        "type": "streamable-http",
+        "url": "https://search.scaff.dev/mcp"
+      }
+    }
+  ]
+}
