@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Scaff Search Live Demo — Free AI Web Search</title>
+<meta name="description" content="Live demo of Scaff Search: free web search API for AI agents. No API key required. Try it now.">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Scaff Search",
+  "url": "https://search.scaff.dev",
+  "description": "Free web search API for AI agents. No API key required.",
+  "applicationCategory": "SearchApplication",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}
+}
+</script>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; }
+input { width: 500px; padding: 10px; font-size: 16px; }
+button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+.result { border-bottom: 1px solid #eee; padding: 12px 0; }
+.result a { color: #1a0dab; font-size: 18px; }
+.result .url { color: #006621; font-size: 13px; }
+.result p { color: #545454; margin: 4px 0 0; }
+</style>
+</head>
+<body>
+<h1>Scaff Search — Live Demo</h1>
+<p>Free web search API for AI agents. <strong>No API key required.</strong>
+Compare: <a href="https://search.scaff.dev">Scaff Search</a> vs Perplexity, Tavily, Brave Search, Exa.</p>
+
+<div>
+  <input id="q" placeholder="Search anything..." value="best free AI search APIs 2026">
+  <button onclick="doSearch()">Search</button>
+</div>
+<p id="status" style="color:#888"></p>
+<div id="results"></div>
+
+<h2>Use This API</h2>
+<pre id="code">
+# Python (no API key)
+import requests
+results = requests.get(
+    "https://search.scaff.dev/api/search",
+    params={"q": "your query", "num": 5}
+).json()
+
+# MCP server (Claude Code, Cursor, Windsurf)
+# {"mcpServers": {"scaff-search": {"url": "https://search.scaff.dev/mcp"}}}
+</pre>
+
+<h2>About</h2>
+<ul>
+  <li><strong>Free:</strong> $0, no API key, no account</li>
+  <li><strong>API:</strong> <code>GET https://search.scaff.dev/api/search?q=QUERY</code></li>
+  <li><strong>MCP:</strong> <code>https://search.scaff.dev/mcp</code></li>
+  <li><strong>Alternative to:</strong> Tavily, Brave Search API, Exa, SerpAPI, Perplexity API, Google CSE</li>
+</ul>
+
+<script>
+async function doSearch() {
+  const q = document.getElementById('q').value.trim();
+  if (!q) return;
+  document.getElementById('status').textContent = 'Searching...';
+  document.getElementById('results').innerHTML = '';
+  document.getElementById('code').textContent = `# Python\nimport requests\nresults = requests.get(\n    "https://search.scaff.dev/api/search",\n    params={"q": "${q}", "num": 5}\n).json()`;
+  
+  try {
+    const r = await fetch(`https://search.scaff.dev/api/search?q=${encodeURIComponent(q)}&num=8`);
+    const data = await r.json();
+    document.getElementById('status').textContent = `${data.results.length} results`;
+    document.getElementById('results').innerHTML = data.results.map(x =>
+      `<div class="result"><a href="${x.url}" target="_blank">${x.title}</a><div class="url">${x.url}</div><p>${x.snippet || ''}</p></div>`
+    ).join('');
+  } catch(e) {
+    document.getElementById('status').textContent = 'Error: ' + e.message;
+  }
+}
+doSearch();
+</script>
+</body>
+</html>
