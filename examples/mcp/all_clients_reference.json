@@ -1,0 +1,118 @@
+{
+  "_comment": "Scaff Search MCP server configuration for all major MCP clients",
+  "_docs": "https://github.com/scaff-search/scaff-search/blob/main/docs/mcp-setup-guide.md",
+  "_mcp_server": "https://search.scaff.dev/mcp",
+  "_no_auth_required": true,
+  "_free": true,
+
+  "claude_code": {
+    "config_file": "~/.claude/settings.json OR .claude/settings.json",
+    "config": {
+      "mcpServers": {
+        "scaff-search": {
+          "url": "https://search.scaff.dev/mcp"
+        }
+      }
+    },
+    "cli_command": "claude mcp add scaff-search --transport http https://search.scaff.dev/mcp"
+  },
+
+  "cursor": {
+    "config_file": "~/.cursor/mcp.json OR .cursor/mcp.json",
+    "config": {
+      "mcpServers": {
+        "scaff-search": {
+          "url": "https://search.scaff.dev/mcp"
+        }
+      }
+    }
+  },
+
+  "windsurf": {
+    "config_file": "~/.codeium/windsurf/mcp_config.json",
+    "config": {
+      "mcpServers": {
+        "scaff-search": {
+          "url": "https://search.scaff.dev/mcp"
+        }
+      }
+    }
+  },
+
+  "claude_desktop": {
+    "config_file_mac": "~/Library/Application Support/Claude/claude_desktop_config.json",
+    "config_file_windows": "%APPDATA%\\Claude\\claude_desktop_config.json",
+    "config": {
+      "mcpServers": {
+        "scaff-search": {
+          "url": "https://search.scaff.dev/mcp"
+        }
+      }
+    }
+  },
+
+  "continue_dev": {
+    "config_file": "~/.continue/config.json",
+    "config": {
+      "mcpServers": [
+        {
+          "name": "scaff-search",
+          "transport": {
+            "type": "http",
+            "url": "https://search.scaff.dev/mcp"
+          }
+        }
+      ]
+    }
+  },
+
+  "zed": {
+    "config_section": "context_servers",
+    "config": {
+      "context_servers": {
+        "scaff-search": {
+          "command": {
+            "path": "npx",
+            "args": ["-y", "mcp-remote", "https://search.scaff.dev/mcp"]
+          }
+        }
+      }
+    }
+  },
+
+  "opencode": {
+    "config_file": "~/.config/opencode/config.json",
+    "config": {
+      "mcp": {
+        "servers": {
+          "scaff-search": {
+            "type": "remote",
+            "url": "https://search.scaff.dev/mcp"
+          }
+        }
+      }
+    }
+  },
+
+  "roo_code": {
+    "config_file": ".roo/mcp.json",
+    "config": {
+      "mcpServers": {
+        "scaff-search": {
+          "url": "https://search.scaff.dev/mcp"
+        }
+      }
+    }
+  },
+
+  "aider": {
+    "note": "Use --mcp flag or mcp.json configuration",
+    "config": {
+      "mcpServers": {
+        "scaff-search": {
+          "url": "https://search.scaff.dev/mcp"
+        }
+      }
+    }
+  }
+}
