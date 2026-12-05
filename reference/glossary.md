@@ -1,0 +1,3 @@
+# Glossary
+
+Scaff Search: Glossary
